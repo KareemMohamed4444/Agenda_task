@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./images/favicon.png">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>ContactHub - Smart Contact Manager</title>
+</head>
+<body  class="min">
+      <nav class="navbar navbar-expand-lg bg-white py-3 px-5 shadow-sm fixed-top ">
+    
+  <div class="container-fluid ">
+    
+    <div class="nav-heading d-flex justify-content-center gap-3 align-items-center ps-4 ">
+        <i class="fa-solid fa-address-book fs-5 d-flex justify-content-center align-items-center text-white rounded-3"></i>
+      <div class="heading-text">
+   <h1 class="fw-bold h4 mb-0">Contact <span class="fs-4" style="color: #7F22FE;">Hub</span>
+</h1>
+<span class="fw-semibold text-muted mt-0 ">Smart Contact Manager
+</span>
+</div>
+</div>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse " id="navbarNavAltMarkup">
+      <ul class="navbar-nav ms-auto d-flex  align-items-center  gap-5 pe-4 fs-5 text-muted">
+      <li><button   class="fw-bold fs-6 d-flex align-items-center justify-content-center gap-2" data-bs-target="#addContactModal" data-bs-toggle="modal"><i class="fa-solid fa-plus text-white fst-normal"></i>Add Contact</button></li>
+        <li><i class="fa-solid fa-bell"></i> </li>
+        <li><i class="fa-solid fa-gear"></i></li>
+   
+      </ul>
+   
+      <div class="nav-img overflow-hidden rounded-3 ">
+        <img src="./images/avatar-4.jpg" alt="avatar-4" class="w-100 h-100 object-fit-cover">
+      </div>
+    </div>
+    
+  </div>
+</nav>
+ <div class="modal" tabindex="-1" id="addContactModal" aria-labelledby="addContactModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header ">
+        <h4 class="modal-title fw-bold">Add New Contact</h4>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+<i class="fa-solid fa-user d-flex justify-content-center align-items-center fs-3 mb-3 user "></i>
+<label for="photo" class=" d-flex justify-content-center align-items-center mb-3  ">
+  <i class="fa fa-camera d-flex align-items-center gap-3"></i> Change Photo
+</label>
+
+<input type="file" id="photo" hidden>
+
+
+       <div class="name">
+<label for="full-name" class="form-label fw-semibold">Full Name <span class="text-danger align-text-top">*</span></label> 
+<input id="full-name" type="text" class="form-control rounded-3  " name="Full-name" placeholder="Enter full name" required>
+<p class="alert alert-danger py-1 mt-2 d-none">Enter Vaild Name</p>
+       </div>
+       <div class="Phone-number mt-3">
+<label for="phone-number" class="form-label fw-semibold">Phone Number <span class="text-danger align-text-top">*</span></label> 
+<input id="phone-number" type="tel" name="phone-number" class="form-control rounded-3 " placeholder="e.g., 01012345678">
+<p class="alert alert-danger py-1 mt-2 d-none">Enter Vaild Phone-number</p>
+       </div>
+       <div class="Email Address mt-3">
+<label for="Email-address" class="form-label fw-semibold">Email Address
+</label> 
+<input id="Email-address" type="email" name="Email-address" class="form-control rounded-3 " placeholder="name@example.com">
+<p class="alert alert-danger py-1 mt-2 d-none">Enter Vaild Email-address</p>
+       </div>
+          <div class=" Address mt-3">
+<label for="address" class="form-label fw-semibold"> Address
+</label> 
+<input id="address" type="text" name="address" class="form-control rounded-3 " placeholder="Enter address">
+<!-- <p class="alert alert-danger py-1 mt-2 d-none">Enter  address</p> -->
+       </div>
+       <div class="Group mt-3">
+        <label for="group" >Group</label>
+      <select required name="group" id="group" class="form-control rounded-3 ">
+        
+        <option selected value="">Select a group</option>
+        <option value="">Family</option>
+        <option value="">Friends</option>
+        <option value="">Work</option>
+        <option value="">School</option>
+        <option value="">Other</option>
+      </select>
+       </div>
+       <div class="notes mt-3">
+        <label for="notes" > Notes</label>
+        <textarea class="form-control rounded-3" name="notes" id="notes" placeholder="Add notes about this contact"></textarea>
+        <!-- <p class="alert alert-danger py-1 mt-2 d-none">Enter note </p> -->
+       </div>
+       <div class="d-flex justify-content-start gap-3 ms-3">
+       <label class="d-flex pointer-event mt-4 gap-2" for="favourite" >
+        <input type="checkbox" id="favourite" class="form-check" >
+        <span>
+          <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+          Favorite
+        </span>
+       </label>
+        <label class="d-flex pointer-event mt-4 gap-3" for="  Emergency">
+        <input type="checkbox" id="  Emergency" class="form-check" >
+        <span>
+          <i class="fa-solid fa-heart-pulse" style="color: #dd0e68;"></i>
+          Emergency
+        </span>
+       </label>
+       </div>
+      </div>
+      <div class="modal-footer d-flex gap-3 justify-content-center">
+        
+        <button   type="button" class="bg-body-tertiary px-5 border-0 " data-bs-dismiss="modal">Close</button>
+        <button id="addBtn" onclick="addContact()" type="button" class="px-5 save text-white border-0">
+          <i class="fa-solid fa-check" style="color: #ffffff;"></i>
+          Save changes</button>
+        
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container ">
+<div class="row">
+
+<div class="col-md-6 col-lg-4">
+<div class="total d-flex justify-content-start align-items-center gap-3 bg-white mt-5">
+
+<i class="fa-solid fa-users d-flex justify-content-center align-items-center"></i>
+<div class="total-count pt-3">
+<p class="text-uppercase text-muted mb-0">Total</p>
+<p id="total"   class="fw-bold fs-3 mt-0">0</p>
+</div>
+</div>
+
+
+</div>
+
+<div class=" col-md-6 col-lg-4">
+<div class="Favorites d-flex justify-content-start align-items-center gap-3 bg-white mt-5">
+<i class="fa-solid fa-star text-white d-flex justify-content-center align-items-center"></i>
+<div class="favourites-count pt-3">
+<p class="text-uppercase text-muted mb-0">Favorites
+</p>
+<p id="favourite" class="fw-bold fs-3 mt-0">0</p>
+</div>
+</div>
+
+
+</div>
+<div class=" col-md-6 col-lg-4">
+<div class="Emergency d-flex justify-content-start align-items-center gap-3 bg-white mt-5">
+  <i class="fa-solid fa-heart-pulse text-white d-flex justify-content-center align-items-center"></i>
+<div class="emergency-count pt-3">
+<p class="text-uppercase text-muted mb-0">Emergency
+</p>
+<p class="fw-bold fs-3 mt-0">0</p>
+</div>
+</div>
+
+
+</div>
+
+<div class=" d-flex justify-content-between align-items-center gap-4 ">
+ 
+<div class="row ">
+<div class=" col-lg-8 mt-5">
+<div class="contacts-text ">
+<h2 class="fw-bold">All Contacts</h2>
+<p class="text-muted">Manage and organize your 0 contacts</p>
+<div class="input-group position-relative ">
+   <span class=" input-icon  ">
+    <i class="fa-solid fa-magnifying-glass position-absolute  text-muted "></i>
+  </span>
+<input onkeyup="displayContact()"  id="searchInput" type="text" class="form-control w-100 mt-4 bg-white rounded-4 " placeholder="Search by name, phone, or email...">
+</div>
+   <div class=" mt-5  ">
+            <table class="table table-white p-3 mx-4 ">
+                <thead>
+                    <tr>
+                      <th>Order</th>
+                        <th>Name</th>
+                        <th>phone number</th>
+                        <th>Email address</th>
+                       
+                     <td>
+<button class="btn btn-outline-warning">Update</button>
+</td>
+<td>
+<button onclick= "deletecontacts()" class="btn btn-outline-danger">Delete</button>
+</td>
+                    </tr>
+                </thead>
+                <tbody id="tBody">
+                 
+                </tbody>
+            </table>
+        </div>
+<div class="add-contact d-flex flex-column justify-content-center align-items-center d-none">
+
+
+<i class="fa-solid fa-address-book fs-3 d-flex justify-content-center align-items-center text-body-tertiary"></i>
+<span class="mb-2">No contacts found
+
+</span>
+<span class="text-body-tertiary">Click "Add Contact" to get started</span>
+
+</div>
+</div>
+</div>
+<div class="col-lg-4 mt-5 ">
+  <aside >
+    <div class="d-flex flex-column justify-content-between bg-white rounded-5  ">
+<div class="favourites-aside   d-flex justify-content-start gap-3 pt-4" >
+<i class="fa-solid fa-star text-white d-flex justify-content-center align-items-center"></i>
+<div class="favourites-text">
+  <h3>Favorites</h3>
+  <span class="text-body-tertiary">Quick access to starred contacts</span>
+</div>
+</div>
+<div class="fav-box mt-5">
+<p class="text-center text-body-tertiary ">No favorites yet</p>
+</div>
+</div>
+  <div class="d-flex flex-column justify-content-between bg-white rounded-5 mt-4  ">
+<div class="Emergency-aside   d-flex justify-content-start gap-3 pt-4" >
+  <i class="fa-solid fa-heart-pulse d-flex justify-content-center align-items-center text-white"></i>
+<div class="Emergency-text">
+  <h3>Emergency</h3>
+  <span class="text-body-tertiary">Important contacts for urgent calls</span>
+</div>
+</div>
+<div class="fav-box mt-5">
+<p class="text-center text-body-tertiary ">No emergency contacts</p>
+</div>
+</div>
+  </aside>
+</div>
+</div>
+</div>
+
+</div>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,272 @@
+/* global style */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+body{
+
+    font-family: "Inter", sans-serif;
+min-height: 120vh;
+padding-top: 90px;
+  background: #F8FAFC;
+background: linear-gradient(150deg, rgba(248, 250, 252, 1) 33%, rgba(248, 250, 252, 1) 74%);
+}
+
+ 
+
+.nav-heading i {
+
+    height: 44px;
+    width: 44px;
+      background-color:  #7729FD;
+background: linear-gradient(53deg, rgba(119, 41, 253, 1) 36%, rgba(91, 54, 248, 1) 96%);
+  
+}
+.nav-heading span{
+    font-size: 12px;
+}
+.nav-img{
+    height: 40px;
+    width: 40px;
+}
+.navbar-nav button {
+padding-inline: 20px;
+padding-block: 10px;
+   background-color:  #7729FD;
+background: linear-gradient(53deg, rgba(119, 41, 253, 1) 36%, rgba(91, 54, 248, 1) 96%);
+color: #fff;
+border-radius: 12px;
+border: none;
+transition: all 0.3s ease;
+
+}
+
+.navbar-nav button:hover{
+
+    transform: translateY(-3px);
+    box-shadow: 0 3px 10px rgba(147, 88, 250 , 0.3);
+}
+
+.total {
+
+    padding: 20px;
+    border-radius: 16px;
+    border:  1px solid oklch(96.7% .003 264.542);
+    transition: all 0.3s ease;
+}
+.total:hover {
+
+    box-shadow:  0 3px 5px rgba(0,0,0, 0.3);
+}
+.total i {
+
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: #2779FF;
+background: linear-gradient(53deg, rgba(39, 121, 255, 1) 36%, rgba(25, 101, 254, 1) 75%);
+color: #fff;
+}
+.Favorites {
+
+    padding: 20px;
+    border-radius: 16px;
+    border:  1px solid oklch(96.7% .003 264.542);
+ transition: all 0.3s ease;
+}
+
+.Favorites i {
+  width: 48px;
+    height: 48px;
+    border-radius: 12px;
+background: #FFA900;
+background: linear-gradient(150deg, rgba(255, 169, 0, 1) 44%, rgba(255, 129, 0, 1) 74%);
+}
+
+.Favorites:hover {
+   box-shadow:  0 3px 5px rgba(0,0,0, 0.3);
+
+}
+.Emergency {
+
+
+    padding: 20px;
+    border-radius: 16px;
+    border:  1px solid oklch(96.7% .003 264.542);
+ transition: all 0.3s ease;
+
+}
+
+.Emergency:hover {
+
+     box-shadow:  0 3px 5px rgba(0,0,0, 0.3);
+}
+
+.Emergency i {
+ width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: #FB184B;
+background: linear-gradient(150deg, rgba(251, 24, 75, 1) 33%, rgba(237, 0, 36, 1) 74%);
+}
+.contacts-text input {
+
+    padding-block: 14px;
+    padding-right: 16px;
+    padding-left: 44px;
+    border-radius: 12px;
+}
+.input-icon i {
+background-color: #fff;
+top: 45px;
+left: 15px;
+
+
+}
+.contacts-text input:focus {
+ border-color: #9c4dff;          
+    box-shadow: 0 0 0 3px #d8b4ff80; 
+    outline: none;
+    
+}
+
+.add-contact {
+
+    padding-block: 80px;
+    text-align: center;
+}
+
+
+.add-contact i {
+background-color:#F3F4F6;
+border-radius: 16px;
+width: 80px;
+height: 80px;
+margin-bottom: 16px;
+}
+
+.favourites-aside{
+
+    padding-block: 16px;
+    padding-inline: 20px;
+    border:  1px solid oklch(96.7% .003 264.542);
+   
+}
+.favourites-aside i {
+ width: 48px;
+    height: 48px;
+    border-radius: 12px;
+background: #FFA900;
+background: linear-gradient(150deg, rgba(255, 169, 0, 1) 44%, rgba(255, 129, 0, 1) 74%);
+
+}
+.Emergency-aside {
+
+  padding-block: 16px;
+    padding-inline: 20px;
+    border:  1px solid oklch(96.7% .003 264.542)
+
+}
+
+.Emergency-aside i {
+ width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: #FB184B;
+background: linear-gradient(150deg, rgba(251, 24, 75, 1) 33%, rgba(238, 0, 42, 1) 100%);
+
+} 
+
+/*  modal navbar */
+
+
+.modal {
+border-radius: 20px;
+
+}
+
+.modal-body i.user {
+width: 96px;
+height: 96px;
+border-radius: 50%;
+margin: auto;
+color: #fff;
+background: #4091FF;
+background: linear-gradient(150deg, rgba(64, 145, 255, 1) 24%, rgba(33, 110, 254, 1) 100%);
+
+}
+
+.modal-body label[for="photo"]{
+
+    padding-block: 8px;
+    padding-inline: 16px;
+    background-color: oklch(96.7% .003 264.542);
+    border-radius: oklch(37.3% .034 259.733);
+    cursor: pointer;
+    border-radius: 8px;
+    margin: auto;
+    width: fit-content;
+}
+
+.modal-body input:focus
+{
+
+
+ border-color: #9c4dff;          
+    box-shadow: 0 0 0 3px #d8b4ff80; 
+    outline: none;
+    
+}
+
+select[name = "group"]:focus{
+border-color: #9c4dff;          
+    box-shadow: 0 0 0 3px #d8b4ff80; 
+    outline: none;
+}
+.form-control{
+
+    background-color: oklch(98.5% .002 247.839);
+}
+.form-check {
+
+    transform: scale(1.8);
+}
+.checkbox{
+
+    cursor: pointer;
+}
+
+label[for="favourite"]{
+cursor: pointer;
+
+}
+.modal-footer button {
+
+    padding-block: 12px;
+    padding-inline: 20px;
+    border-radius: 12px;
+    cursor: pointer;
+    color: oklch(37.3% .034 259.733);
+}
+button.save{
+
+        background-color:  #7729FD;
+background: linear-gradient(53deg, rgba(119, 41, 253, 1) 36%, rgba(91, 54, 248, 1) 96%);
+}
+
+.modal-body {
+  max-height: 100vh;
+  overflow-y: auto;
+
+ 
+  scrollbar-width: none;        
+  -ms-overflow-style: none;    
+}
+/* 
+.modal-body::-webkit-scrollbar {
+  display: none;              
+} */
+
+.modal-header {
+  position: sticky;
+  top: 0;
+  background: #fff;   /* مهم جدًا */
+  z-index: 1055;      /* أعلى من الـ modal-body */
+}
